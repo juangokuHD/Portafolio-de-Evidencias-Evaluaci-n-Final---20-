@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Productos</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6f9;
+      padding: 30px;
+      margin: 0;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+    .header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .titulo {
+      margin: 0;
+      font-size: 28px;
+    }
+    .btn-regresar {
+      background: #e74c3c;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.3s;
+    }
+    .btn-regresar:hover {
+      background: #c0392b;
+      transform: translateY(-2px);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th {
+      background: #34495e;
+      color: white;
+      padding: 18px 15px;
+      text-align: left;
+    }
+    td {
+      padding: 16px 15px;
+      border-bottom: 1px solid #eee;
+    }
+    tr:hover {
+      background: #f8f9fa;
+    }
+    .precio {
+      font-weight: bold;
+      color: #27ae60;
+    }
+    .categoria-badge {
+      background: #e8f0fe;
+      color: #3498db;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+    .acciones {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      padding: 8px 14px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .btn-warning { background: #f39c12; color: white; }
+    .btn-danger   { background: #e74c3c; color: white; }
+    .btn-success  { background: #27ae60; color: white; }
+    .btn-primary  { background: #3498db; color: white; }
+    .btn-info     { background: #17a2b8; color: white; }
+    .sin-productos {
+      text-align: center;
+      padding: 40px;
+      color: #7f8c8e;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Botón para regresar -->
+    <div class="header">
+      <h2 class="titulo">📋 Lista de Productos</h2>
+      <button onclick="window.close()" class="btn-regresar">
+        ← Regresar al Original
+      </button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Descripción</th>
+          <th>Precio</th>
+          <th>Categoría</th>
+          <th class="text-center">Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Aquí puedes poner tus productos reales más adelante -->
+        <tr>
+          <td><strong>Laptop Gaming Pro</strong></td>
+          <td>Intel i7, 16GB RAM, 512GB SSD, RTX 4060</td>
+          <td class="precio">$1,299</td>
+          <td><span class="categoria-badge">Electrónica</span></td>
+          <td class="acciones">
+            <button class="btn btn-warning">✏️ Editar</button>
+            <button class="btn btn-danger">🗑️ Eliminar</button>
+            <button class="btn btn-success">📱 WhatsApp</button>
+            <button class="btn btn-primary">📘 Facebook</button>
+            <button class="btn btn-info">𝕏 X</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
