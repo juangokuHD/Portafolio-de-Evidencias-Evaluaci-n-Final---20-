@@ -61,3 +61,47 @@ For more information on using the Angular CLI, including detailed command refere
 =======
 # Portafolio-de-Evidencias-Evaluaci-n-Final---20-
 >>>>>>> 89316dd8b4acb56010c45f65b13304f81cac3045
+
+## nombre del alumno:
+Juandiego Esquivel Velazquez
+
+## Grupo y Carrera
+5A Desarrollo de software Multiplataforma
+
+## Descripción del proyecto
+
+**InventarioApp** es una aplicación web de gestión de inventario desarrollada en Angular.  
+
+El objetivo del proyecto es demostrar las habilidades adquiridas durante el curso mediante la creación de un sistema que permite **administrar productos de un inventario**, incluyendo el registro, visualización, modificación y control de existencias de productos.
+
+Esta aplicación forma parte del **Portafolio de Evidencias** de la Evaluación Final, donde se integran los conocimientos de desarrollo frontend con Angular, estructuración de proyectos, manejo de rutas, servicios y modelos de datos.
+
+## Lista de actividades integradas
+
+- Creación de una aplicación Single Page Application (SPA) con Angular
+- Uso de enrutamiento (`app.routes.ts`)
+- Creación y organización de componentes en la carpeta `paginas`
+- Definición de modelos de datos en la carpeta `modelos`
+- Implementación de servicios en la carpeta `servicios` para manejar la lógica de negocio
+- Estructuración modular del proyecto siguiendo las mejores prácticas de Angular
+- Manejo de componentes raíz y estilos
+- Preparación del proyecto para despliegue y evaluación final
+
+## Tecnologías utilizadas
+
+- **Angular** - Versión 21 (Angular CLI)
+- **TypeScript**
+- **HTML5**
+- **CSS3** (con posibilidad de SCSS)
+- **Angular Routing** (para navegación entre páginas)
+- **Git + GitHub** (control de versiones)
+
+## Pasos para ejecutar el proyecto
+
+### Requisitos previos
+
+- Tener instalado [Node.js](https://nodejs.org/) (versión 18 o superior recomendada)
+- Tener instalado Angular CLI de forma global:
+
+```bash
+npm install -g @angular/cli
